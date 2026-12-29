@@ -91,9 +91,6 @@
         {"type": "bitmap", "file": "skydinse/extras/game_logos/mineattack-vi.png", "ascent": 4, "height": 45, "chars": ["蕉"]},
 
 
-        {"type": "bitmap", "file": "skydinse/extras/emojis/openmoji/red-heart.png", "ascent": 9, "height": 13, "chars": ["♥"]},
-        {"type": "bitmap", "file": "skydinse/extras/emojis/openmoji/orange-heart.png", "ascent": 9, "height": 13, "chars": ["❤"]},
-        {"type": "bitmap", "file": "skydinse/extras/emojis/openmoji/blue-heart.png", "ascent": 9, "height": 13, "chars": ["♡"]},
         {"type": "bitmap", "file": "skydinse/extras/emojis/openmoji/beating-heart.png", "ascent": 9, "height": 13, "chars": ["💓"]},
         {"type": "bitmap", "file": "skydinse/extras/emojis/openmoji/broken-heart.png", "ascent": 10, "height": 13, "chars": ["💔"]},
         {"type": "bitmap", "file": "skydinse/extras/emojis/openmoji/sweat-droplets.png", "ascent": 10, "height": 13, "chars": ["💦"]},

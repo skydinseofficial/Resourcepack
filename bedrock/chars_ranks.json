@@ -149,6 +149,7 @@
     "PUA pages E0–E7 are emitted — vanilla A-Z stay intact (no glyph_00).",
     "Java ranks on U+E0xx/U+E1xx keep the same codepoints for Geyser.",
     "CJK ranks (manager/captain/translator/media) are forced to PUA — Bedrock CJK font wins otherwise.",
+    "For Bedrock prefixes use {font.rank::*} / fontToBedrock() — not the Java 建/發/语/起 chars.",
     "Everything else (½, ★, non-BMP emoji, Hangul B0 nameplates) is aliased to E3+."
   ]
 }
